@@ -1,0 +1,15 @@
+export const officialWebsiteBySchemeName = {
+  'PM-KISAN': 'https://pmkisan.gov.in/',
+  'Ayushman Bharat PM-JAY': 'https://pmjay.gov.in/',
+  'Pradhan Mantri Ujjwala Yojana': 'https://www.pmuy.gov.in/',
+  'Pradhan Mantri Awas Yojana Gramin': 'https://pmayg.nic.in/netiay/home.aspx',
+  'Pradhan Mantri Mudra Yojana': 'https://www.mudra.org.in/',
+  'National Scholarship Portal - Central Sector Scheme': 'https://scholarships.gov.in/',
+  'Stand-Up India': 'https://www.standupmitra.in/',
+  'PM SVANidhi': 'https://pmsvanidhi.mohua.gov.in/',
+  'Gruha Lakshmi': 'https://sevasindhu.karnataka.gov.in/',
+  'Shakti': 'https://transport.karnataka.gov.in/',
+  'Yuva Nidhi': 'https://sevasindhu.karnataka.gov.in/',
+  'Ksheera Bhagya': 'https://wcd.karnataka.gov.in/',
+  'Anna Bhagya': 'https://ahara.karnataka.gov.in/',
+};

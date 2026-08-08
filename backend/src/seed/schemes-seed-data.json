@@ -1,0 +1,305 @@
+[
+  {
+    "name": "PM-KISAN",
+    "department": "Ministry of Agriculture and Farmers Welfare",
+    "description": "Income support of Rs 6,000 per year to eligible farmer families in three instalments.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 200000,
+      "occupation": ["farmer", "agriculture"],
+      "category": ["general", "obc", "sc", "st", "ews"],
+      "location": ["All India"],
+      "landOwnershipRequired": true
+    },
+    "requiredDocuments": [
+      { "name": "Aadhaar card", "description": "Used to verify identity and link the benefit to the farmer." },
+      { "name": "Bank account details", "description": "The installment is sent directly to the bank account." },
+      { "name": "Land records / RTC", "description": "Shows the landholding that makes the farmer eligible." }
+    ],
+    "applicationSteps": [
+      "Confirm that your land records are updated.",
+      "Verify Aadhaar and bank details.",
+      "Apply through the official PM-KISAN portal or local office."
+    ]
+  },
+  {
+    "name": "Ayushman Bharat PM-JAY",
+    "department": "National Health Authority",
+    "description": "Health coverage support for eligible families to reduce hospital treatment costs.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 300000,
+      "occupation": [],
+      "category": ["bpl", "sc", "st", "obc", "ews"],
+      "location": ["All India"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Aadhaar card", "description": "Used to confirm identity for hospital enrolment." },
+      { "name": "Ration card or family card", "description": "Helps verify the household for coverage checks." },
+      { "name": "Mobile number", "description": "Used for OTP and benefit updates." }
+    ],
+    "applicationSteps": [
+      "Check whether your family appears in the beneficiary list.",
+      "Carry identity documents to an empanelled hospital or CSC.",
+      "Complete e-KYC if required."
+    ]
+  },
+  {
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "department": "Ministry of Petroleum and Natural Gas",
+    "description": "Subsidised LPG connection support for eligible households.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 180000,
+      "occupation": [],
+      "category": ["bpl", "sc", "st", "obc"],
+      "location": ["All India"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Aadhaar card", "description": "Primary identity proof for the household." },
+      { "name": "Address proof", "description": "Shows where the LPG connection will be issued." },
+      { "name": "Bank account details", "description": "Required for subsidy transfer and verification." }
+    ],
+    "applicationSteps": [
+      "Collect identity and address proof.",
+      "Submit the form at an LPG distributor or online portal.",
+      "Wait for verification and cylinder connection allocation."
+    ]
+  },
+  {
+    "name": "Pradhan Mantri Awas Yojana Gramin",
+    "department": "Ministry of Rural Development",
+    "description": "Housing assistance for rural households needing a pucca home.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 250000,
+      "occupation": [],
+      "category": ["bpl", "sc", "st", "obc"],
+      "location": ["All India"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Aadhaar card", "description": "Confirms the applicant's identity." },
+      { "name": "Income certificate", "description": "Shows the household income for eligibility review." },
+      { "name": "Residence proof", "description": "Confirms the rural address for the house benefit." }
+    ],
+    "applicationSteps": [
+      "Check the rural beneficiary survey or gram panchayat list.",
+      "Submit the application with income and identity documents.",
+      "Track verification and house sanction status."
+    ]
+  },
+  {
+    "name": "Pradhan Mantri Mudra Yojana",
+    "department": "Ministry of Finance",
+    "description": "Collateral-free loans for small businesses and self-employment needs.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 500000,
+      "occupation": ["self-employed", "entrepreneur", "shop owner", "artisan"],
+      "category": ["general", "obc", "sc", "st", "ews"],
+      "location": ["All India"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Identity proof", "description": "Confirms the applicant's identity." },
+      { "name": "Address proof", "description": "Needed by the lender for verification." },
+      { "name": "Business plan or activity details", "description": "Explains how the loan will be used." }
+    ],
+    "applicationSteps": [
+      "Choose a bank, NBFC, or microfinance partner.",
+      "Share basic business and identity documents.",
+      "Complete loan assessment and account disbursal."
+    ]
+  },
+  {
+    "name": "National Scholarship Portal - Central Sector Scheme",
+    "department": "Ministry of Education",
+    "description": "Scholarship support for students from eligible income brackets and academic backgrounds.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 500000,
+      "occupation": ["student"],
+      "category": ["general", "obc", "sc", "st", "ews"],
+      "location": ["All India"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Student ID or admission proof", "description": "Shows that the applicant is enrolled in an institution." },
+      { "name": "Income certificate", "description": "Used to check the scholarship income limit." },
+      { "name": "Bank account details", "description": "Scholarship money is credited here."
+      }
+    ],
+    "applicationSteps": [
+      "Register on the National Scholarship Portal.",
+      "Upload institution and income documents.",
+      "Submit before the scheme deadline."
+    ]
+  },
+  {
+    "name": "Stand-Up India",
+    "department": "Ministry of Finance",
+    "description": "Bank loan support for SC, ST, and women entrepreneurs to start new ventures.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 1000000,
+      "occupation": ["entrepreneur", "business owner", "self-employed"],
+      "category": ["sc", "st", "women"],
+      "location": ["All India"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Identity and address proof", "description": "Needed for applicant verification." },
+      { "name": "Category certificate", "description": "Confirms SC, ST, or women entrepreneur eligibility." },
+      { "name": "Project report", "description": "Describes the business the loan will support." }
+    ],
+    "applicationSteps": [
+      "Prepare a short project report.",
+      "Apply through a bank branch or the portal.",
+      "Undergo bank appraisal and loan sanction."
+    ]
+  },
+  {
+    "name": "PM SVANidhi",
+    "department": "Ministry of Housing and Urban Affairs",
+    "description": "Working capital loan for street vendors affected by income disruption.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 300000,
+      "occupation": ["street vendor", "vendor"],
+      "category": ["general", "obc", "sc", "st", "ews"],
+      "location": ["All India"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Street vendor certificate or survey proof", "description": "Shows that the applicant works as a street vendor." },
+      { "name": "Aadhaar card", "description": "Used for identity verification and loan processing." },
+      { "name": "Bank account details", "description": "Loan proceeds are transferred here." }
+    ],
+    "applicationSteps": [
+      "Check whether your local body issued vendor recognition.",
+      "Submit the loan request with identity proof.",
+      "Track approval and repayment schedule."
+    ]
+  },
+  {
+    "name": "Gruha Lakshmi",
+    "department": "Department of Women and Child Development, Karnataka",
+    "description": "Monthly assistance for women heads of households in Karnataka.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 400000,
+      "occupation": [],
+      "category": ["women"],
+      "location": ["Karnataka"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Aadhaar card", "description": "Verifies the household head's identity." },
+      { "name": "Ration card", "description": "Helps establish household details and family linkage." },
+      { "name": "Bank account details", "description": "Monthly assistance is transferred directly." }
+    ],
+    "applicationSteps": [
+      "Confirm the woman applicant is the household head or registered beneficiary.",
+      "Apply through the Karnataka Seva Sindhu portal or local camp.",
+      "Monitor payment approval status."
+    ]
+  },
+  {
+    "name": "Shakti",
+    "department": "Transport Department, Karnataka",
+    "description": "Free bus travel for women residents of Karnataka on eligible state transport services.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": null,
+      "occupation": [],
+      "category": ["women"],
+      "location": ["Karnataka"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Government ID", "description": "Used to confirm identity and state residence." },
+      { "name": "Residence proof", "description": "Shows that the applicant lives in Karnataka." },
+      { "name": "Mobile number", "description": "Helpful for updates and card verification."
+      }
+    ],
+    "applicationSteps": [
+      "Check whether your route is covered by the scheme.",
+      "Carry a valid ID while boarding eligible bus services.",
+      "Use the scheme as per the state transport instructions."
+    ]
+  },
+  {
+    "name": "Yuva Nidhi",
+    "department": "Department of Youth Empowerment and Sports, Karnataka",
+    "description": "Unemployment allowance support for eligible educated youth in Karnataka.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 300000,
+      "occupation": ["unemployed graduate", "unemployed diploma holder", "job seeker", "student"],
+      "category": ["general", "obc", "sc", "st", "ews"],
+      "location": ["Karnataka"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Degree / diploma certificate", "description": "Shows educational qualification." },
+      { "name": "Aadhaar card", "description": "Used for identity verification." },
+      { "name": "Bank details", "description": "Allowance is credited to the account."
+      }
+    ],
+    "applicationSteps": [
+      "Verify education and unemployment criteria.",
+      "Submit the application through the state portal.",
+      "Track allowance approval and disbursal."
+    ]
+  },
+  {
+    "name": "Ksheera Bhagya",
+    "department": "Department of Women and Child Development, Karnataka",
+    "description": "Nutritious milk support for children and students in Karnataka institutions.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": null,
+      "occupation": ["student"],
+      "category": ["general", "obc", "sc", "st", "ews"],
+      "location": ["Karnataka"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "School or anganwadi ID", "description": "Shows that the child is enrolled in a participating institution." },
+      { "name": "Parent or guardian contact details", "description": "Used for communication with the institution." },
+      { "name": "Residence proof", "description": "Confirms Karnataka residency where required." }
+    ],
+    "applicationSteps": [
+      "Check if your school or institution receives the scheme supply.",
+      "Share enrollment details with the school office.",
+      "Receive the milk support through the institution."
+    ]
+  },
+  {
+    "name": "Anna Bhagya",
+    "department": "Department of Food and Civil Supplies, Karnataka",
+    "description": "Food grain support for eligible Karnataka households through the public distribution system.",
+    "eligibilityCriteria": {
+      "minIncome": null,
+      "maxIncome": 400000,
+      "occupation": [],
+      "category": ["bpl", "antyodaya", "sc", "st", "obc"],
+      "location": ["Karnataka"],
+      "landOwnershipRequired": false
+    },
+    "requiredDocuments": [
+      { "name": "Ration card", "description": "Primary household record for food grain allocation." },
+      { "name": "Aadhaar card", "description": "Used to verify the family members." },
+      { "name": "Residence proof", "description": "Confirms Karnataka residence."
+      }
+    ],
+    "applicationSteps": [
+      "Confirm your ration card category and family details.",
+      "Visit the fair price shop or local office for verification if needed.",
+      "Collect the food grain entitlement as notified."
+    ]
+  }
+]
